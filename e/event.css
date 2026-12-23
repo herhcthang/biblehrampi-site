@@ -1,0 +1,39 @@
+/* Shared event page: Bible Hrampi tokens (live :root, Oct 22) and its btn/btn-primary/btn-outline look. Self-contained: no Next build needed. */
+:root{--bg:#FBF9F6;--card:#FFFFFF;--text:#2D3436;--text-dark:#1A1F20;--muted:#606566;--faint:#676B6C;--sage:#7C9885;--sage-hover:#6B8874;--gold:#C9A962;--gold-hover:#B89852;--gold-ink:#82672D;--footer:#2D3436;--footer-text:#FBF9F6;--footer-muted:#C8C8C6;--rule:rgba(45,52,54,.13);
+  --serif:Georgia,"Times New Roman",serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:1.0625rem/1.6 var(--sans);-webkit-font-smoothing:antialiased;min-height:100vh;display:flex;flex-direction:column}
+.wrap{width:100%;max-width:46rem;margin-inline:auto;padding-inline:max(1rem,min(4vw,2.5rem))}
+.skip{position:fixed;left:1rem;top:-4rem;z-index:10;background:var(--text);color:var(--bg);padding:.6rem 1rem;border-radius:4px;font-weight:600}
+.skip:focus{top:1rem}
+.nav .wrap{height:4.25rem;display:flex;align-items:center;max-width:78rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--text);text-decoration:none}
+.brand svg{height:1.15rem;width:auto;color:var(--text)}
+.brand span{font-family:var(--serif);font-size:1.15rem;letter-spacing:-.01em}
+main{flex:1;outline:none;padding-block:clamp(2rem,6vw,4.5rem)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:clamp(1.4rem,4vw,2.4rem);box-shadow:0 18px 40px -30px rgba(45,52,54,.45)}
+.status{color:var(--muted);margin:0}
+.eyebrow{margin:0 0 .5rem;font-family:var(--serif);font-style:italic;color:var(--gold-ink);font-size:1.05rem}
+h1{font-family:var(--serif);font-weight:400;letter-spacing:-.02em;line-height:1.08;font-size:clamp(2rem,6vw,2.9rem);margin:0 0 1.4rem;overflow-wrap:anywhere}
+dl{margin:0 0 1.6rem;border-top:1px solid var(--rule)}
+dl div{display:grid;grid-template-columns:5.5rem 1fr;gap:.75rem;padding:.8rem 0;border-bottom:1px solid var(--rule)}
+dt{color:var(--faint);font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;padding-top:.15rem}
+dd{margin:0;overflow-wrap:anywhere}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{min-height:3rem;display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.35rem;border-radius:6px;font-size:.95rem;font-weight:600;line-height:1.1;text-decoration:none;transition:background-color .25s,border-color .25s,color .25s}
+.btn-primary{background:var(--sage);color:var(--text-dark);box-shadow:inset 0 0 0 1px rgba(107,136,116,.55),0 12px 26px -18px rgba(45,52,54,.55)}
+.btn-primary:hover{background:var(--sage-hover);color:#0F1314}
+.btn-outline{color:var(--text);border:1.5px solid var(--gold);background:var(--card)}
+.btn-outline:hover{border-color:var(--gold-hover);background:#F8F3E8}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--text);outline-offset:3px}
+.fine{margin:1.4rem 0 0;color:var(--faint);font-size:.9rem}
+.unavailable p{color:var(--muted);margin:0 0 1.4rem}
+.foot{background:var(--footer);color:var(--footer-muted);font-size:.92rem}
+.foot .wrap{max-width:78rem;padding-block:2rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;align-items:baseline}
+.foot p{margin:0}
+.foot .wordmark{font-family:var(--serif);font-size:1.25rem;color:var(--footer-text)}
+.foot a{color:var(--footer-muted);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(201,169,98,.45)}
+.foot a:hover{color:var(--footer-text)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
